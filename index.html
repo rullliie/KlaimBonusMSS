@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Klaim Bonus Peserta</title>
 <style>
-:root{--navy:#202b50;--ink:#202638;--muted:#6c7487;--line:#e5e8ef;--bg:#f4f6fa;--accent:#586de8;--good:#16845b;--bad:#bd3b48}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.wrap{max-width:760px;margin:34px auto;padding:0 16px}.hero{background:linear-gradient(135deg,#202b50,#354875);color:white;border-radius:20px;padding:30px 28px;margin-bottom:18px}.eyebrow{font-size:11px;letter-spacing:.13em;font-weight:800;color:#cbd5f3}.hero h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:10px 0}.hero p{color:#e0e6f6;margin:0}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:16px;box-shadow:0 8px 28px #17264a0a}.section-title{font-size:17px;font-weight:800;margin:0 0 4px}.hint{color:var(--muted);font-size:13px;margin:0 0 18px}.field{margin:15px 0}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #d8dce6;border-radius:11px;padding:12px 13px;font:inherit;background:#fff;color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #586de81a}.field textarea{min-height:112px;resize:vertical}.required{color:var(--bad)}.gift{display:flex;gap:14px;align-items:center;background:#f6f7fb;border-radius:13px;padding:14px}.gift-icon{width:46px;height:46px;border-radius:12px;background:white;display:grid;place-items:center;font-size:23px}.gift small{display:block;color:var(--muted)}button{border:0;border-radius:12px;padding:13px 18px;background:var(--accent);color:white;font:inherit;font-weight:800;cursor:pointer}button:disabled{opacity:.42;cursor:not-allowed}.submit{width:100%;margin-top:18px}.status{display:none;padding:13px 15px;border-radius:12px;margin-top:14px;font-size:14px}.status.show{display:block}.status.ok{background:#e9f7f0;color:#126644}.status.err{background:#fff0f1;color:#a52d3a}.foot{text-align:center;color:var(--muted);font-size:12px;padding:10px}.admin-link{display:block;text-align:center;color:var(--muted);font-size:12px;margin:18px;text-decoration:underline;cursor:pointer}.admin{display:none}.admin.show{display:block}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-grid .wide{grid-column:1/-1}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}.secondary{background:#e9ecf5;color:#283454}.hidden-frame{display:none}.success{text-align:center;padding:26px 10px}.success .check{font-size:42px;color:var(--good)}@media(max-width:560px){.wrap{margin:16px auto}.hero{padding:24px 20px}.panel{padding:19px}.admin-grid{grid-template-columns:1fr}.admin-grid .wide{grid-column:auto}}
+:root{--navy:#202b50;--ink:#202638;--muted:#6c7487;--line:#e5e8ef;--bg:#f4f6fa;--accent:#586de8;--good:#16845b;--bad:#bd3b48}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.wrap{max-width:760px;margin:34px auto;padding:0 16px}.hero{background:linear-gradient(135deg,#202b50,#354875);color:white;border-radius:20px;padding:30px 28px;margin-bottom:18px}.eyebrow{font-size:11px;letter-spacing:.13em;font-weight:800;color:#cbd5f3}.hero h1{font-size:clamp(26px,5vw,36px);line-height:1.15;margin:10px 0}.hero p{color:#e0e6f6;margin:0}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;margin-bottom:16px;box-shadow:0 8px 28px #17264a0a}.section-title{font-size:17px;font-weight:800;margin:0 0 4px}.hint{color:var(--muted);font-size:13px;margin:0 0 18px}.field{margin:15px 0}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #d8dce6;border-radius:11px;padding:12px 13px;font:inherit;background:#fff;color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #586de81a}.field textarea{min-height:112px;resize:vertical}.required{color:var(--bad)}.gift{display:flex;gap:14px;align-items:center;background:#f6f7fb;border-radius:13px;padding:14px}.gift-icon{width:46px;height:46px;border-radius:12px;background:white;display:grid;place-items:center;font-size:23px} .gift small{display:block;color:var(--muted)}button{border:0;border-radius:12px;padding:13px 18px;background:var(--accent);color:white;font:inherit;font-weight:800;cursor:pointer}button:disabled{opacity:.42;cursor:not-allowed}.submit{width:100%;margin-top:18px}.status{display:none;padding:13px 15px;border-radius:12px;margin-top:14px;font-size:14px}.status.show{display:block}.status.ok{background:#e9f7f0;color:#126644}.status.err{background:#fff0f1;color:#a52d3a}.foot{text-align:center;color:var(--muted);font-size:12px;padding:10px}.admin-link{display:block;text-align:center;color:var(--muted);font-size:12px;margin:18px;text-decoration:underline;cursor:pointer}.admin{display:none}.admin.show{display:block}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-grid .wide{grid-column:1/-1}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}.secondary{background:#e9ecf5;color:#283454}.hidden-frame{display:none}.success{text-align:center;padding:26px 10px}@media(max-width:560px){.wrap{margin:16px auto}.hero{padding:24px 20px}.panel{padding:19px}.admin-grid{grid-template-columns:1fr}.admin-grid .wide{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -30,10 +30,10 @@
     <div id="status" class="status" role="status" aria-live="polite"></div>
   </form>
 </main>
-<section id="donePanel" class="panel success" hidden><div class="check">✓</div><h2>Terima kasih!</h2><p>Formulir berhasil dikirim. Silakan cek email kamu, termasuk folder spam atau promosi.</p></section>
+<section id="donePanel" class="panel success" hidden><div style="font-size:42px;color:var(--good)">✓</div><h2>Terima kasih!</h2><p>Formulir berhasil dikirim. Silakan cek email kamu, termasuk folder spam atau promosi.</p></section>
 <a class="admin-link" id="adminToggle">Pengaturan admin</a>
 <section class="panel admin" id="adminPanel">
-  <h2 class="section-title">Pengaturan event</h2><p class="hint">Atur tampilan form dan file bonus. Simpan perubahan untuk menerapkannya ke semua pengunjung.</p>
+  <h2 class="section-title">Pengaturan event & email</h2><p class="hint">Atur tampilan form, file bonus, dan isi email yang diterima customer.</p>
   <div class="field"><label>Password admin</label><input id="adminPassword" type="password" placeholder="Password admin"></div>
   <div class="admin-grid">
     <div class="field wide"><label>Nama event</label><input id="cfgEvent" placeholder="Nama event"></div>
@@ -44,32 +44,84 @@
     <div class="field wide"><label>Nama file bonus</label><input id="cfgFileName"></div>
     <div class="field wide"><label>Keterangan file bonus</label><input id="cfgFileDesc"></div>
     <div class="field wide"><label>Google Drive File ID</label><input id="cfgFileId" placeholder="ID file dari URL Google Drive"></div>
+    <div class="field wide"><label>Subject email</label><input id="cfgEmailSubject" placeholder="Bonus materi: {event}"></div>
+    <div class="field wide"><label>Isi email</label><textarea id="cfgEmailBody" style="min-height:220px" placeholder="Halo {nama},&#10;&#10;Terima kasih sudah mengikuti {event}.&#10;&#10;File bonus terlampir pada email ini.&#10;&#10;Salam,&#10;Creator Center"></textarea><small style="color:var(--muted)">Placeholder yang bisa digunakan: {nama}, {event}, dan {file}. Tulis salam penutup sesuai kebutuhan.</small></div>
   </div>
-  <div class="hint">Upload file bonus ke Google Drive, lalu tempel ID file dari URL. Pastikan akun pemilik Apps Script punya akses ke file tersebut.</div>
-  <div class="admin-actions"><button type="button" id="saveConfig">Simpan pengaturan</button><button type="button" class="secondary" id="reloadConfig">Muat ulang</button></div>
-  <div id="adminStatus" class="status" role="status"></div>
+  <div class="hint">Upload file bonus ke Google Drive, lalu tempel ID file. Pastikan akun pemilik Apps Script punya akses ke file tersebut.</div>
+  <div class="admin-actions"><button type="button" id="saveConfig">Save</button><button type="button" class="secondary" id="reloadConfig">Muat ulang</button></div>
+  <div id="adminStatus" class="status" role="status" aria-live="polite"></div>
 </section>
 <div class="foot">Data digunakan untuk keperluan administrasi event dan pengiriman bonus materi.</div>
 </div>
 <iframe name="submitFrame" id="submitFrame" class="hidden-frame"></iframe>
 <iframe name="adminFrame" id="adminFrame" class="hidden-frame"></iframe>
 <script>
-// Ganti URL ini setelah deploy Google Apps Script sebagai Web App.
-const API_URL = 'https://script.google.com/macros/s/AKfycbwqSJwucH42h6pxuWVVa3Z3Gdi220zaZaQhH3ZMPBcErU34zCu1XzGsKr_QpoVWgFXJBg/exec';
+const API_URL = 'PASTE_APPS_SCRIPT_WEB_APP_URL_HERE';
 let config = {};
+let adminSaveTimer = null;
 const $ = id => document.getElementById(id);
 function showStatus(el,msg,type){el.textContent=msg;el.className='status show '+type}
-function applyConfig(c){config=c||{};$('heroTitle').textContent=c.title||'Terima Kasih Sudah Bergabung!';$('heroDesc').textContent=c.description||'Isi formulir singkat berikut untuk mendapatkan file eksklusif dari event ini.';$('eventLabel').textContent=c.eventName||'Nama Event';$('testimonialLabel').textContent=(c.testimonialQuestion||'Apa kesan dan pengalaman kamu selama mengikuti event ini?')+' *';$('requestLabel').textContent=(c.requestQuestion||'Materi seperti apa lagi yang kamu butuhkan?')+' *';$('fileName').textContent=c.fileName||'Bonus Materi';$('fileDesc').textContent=c.fileDescription||'File eksklusif peserta akan dikirim ke email kamu.';$('cfgEvent').value=c.eventName||'';$('cfgTitle').value=c.title||'';$('cfgDesc').value=c.description||'';$('cfgTestimonial').value=c.testimonialQuestion||'';$('cfgRequest').value=c.requestQuestion||'';$('cfgFileName').value=c.fileName||'';$('cfgFileDesc').value=c.fileDescription||'';$('cfgFileId').value=c.fileId||''}
-function loadConfig(){if(!API_URL.startsWith('https://script.google.com/')){applyConfig({eventName:'Workshop Content Creator',title:'Terima Kasih Sudah Bergabung!',description:'Isi formulir singkat berikut untuk mendapatkan file eksklusif dari event ini.',testimonialQuestion:'Apa kesan dan pengalaman kamu selama mengikuti event ini?',requestQuestion:'Materi seperti apa lagi yang kamu butuhkan?',fileName:'Bonus Materi Workshop',fileDescription:'File eksklusif peserta akan dikirim ke email kamu.'});return}const s=document.createElement('script');s.src=API_URL+'?action=config&callback=receiveConfig&_='+Date.now();document.body.appendChild(s)}
+function applyConfig(c){
+  config=c||{};
+  $('heroTitle').textContent=c.title||'Terima Kasih Sudah Bergabung!';
+  $('heroDesc').textContent=c.description||'Isi formulir singkat berikut untuk mendapatkan file eksklusif dari event ini.';
+  $('eventLabel').textContent=c.eventName||'Nama Event';
+  $('testimonialLabel').textContent=(c.testimonialQuestion||'Apa kesan dan pengalaman kamu selama mengikuti event ini?')+' *';
+  $('requestLabel').textContent=(c.requestQuestion||'Materi seperti apa lagi yang kamu butuhkan?')+' *';
+  $('fileName').textContent=c.fileName||'Bonus Materi';
+  $('fileDesc').textContent=c.fileDescription||'File eksklusif peserta akan dikirim ke email kamu.';
+  $('cfgEvent').value=c.eventName||'';$('cfgTitle').value=c.title||'';$('cfgDesc').value=c.description||'';
+  $('cfgTestimonial').value=c.testimonialQuestion||'';$('cfgRequest').value=c.requestQuestion||'';
+  $('cfgFileName').value=c.fileName||'';$('cfgFileDesc').value=c.fileDescription||'';$('cfgFileId').value=c.fileId||'';
+  $('cfgEmailSubject').value=c.emailSubject||'Bonus materi: {event}';
+  $('cfgEmailBody').value=c.emailBody||'Halo {nama},\n\nTerima kasih sudah mengikuti {event}.\n\nBerikut file bonus yang kamu klaim. File terlampir pada email ini.\n\nSalam,\nCreator Center';
+}
+function loadConfig(){
+  if(!API_URL.startsWith('https://script.google.com/')){
+    applyConfig({eventName:'Workshop Content Creator',title:'Terima Kasih Sudah Bergabung!',description:'Isi formulir singkat berikut untuk mendapatkan file eksklusif dari event ini.',testimonialQuestion:'Apa kesan dan pengalaman kamu selama mengikuti event ini?',requestQuestion:'Materi seperti apa lagi yang kamu butuhkan?',fileName:'Bonus Materi Workshop',fileDescription:'File eksklusif peserta akan dikirim ke email kamu.',emailSubject:'Bonus materi: {event}',emailBody:'Halo {nama},\n\nTerima kasih sudah mengikuti {event}.\n\nBerikut file bonus yang kamu klaim. File terlampir pada email ini.\n\nSalam,\nCreator Center'});
+    return;
+  }
+  const s=document.createElement('script');s.src=API_URL+'?action=config&callback=receiveConfig&_='+Date.now();s.onerror=()=>showStatus($('adminStatus'),'Gagal memuat pengaturan. Periksa URL Apps Script dan deployment.','err');document.body.appendChild(s);
+}
 window.receiveConfig = data => applyConfig(data);
 function valid(){return $('claimForm').checkValidity() && $('name').value.trim() && $('wa').value.trim() && $('testimonial').value.trim() && $('request').value.trim()}
 $('claimForm').addEventListener('input',()=>$('submitBtn').disabled=!valid());
-$('claimForm').addEventListener('submit',e=>{if(!valid()){e.preventDefault();return}if(!API_URL.startsWith('https://script.google.com/')){e.preventDefault();showStatus($('status'),'Backend belum dipasang. Ikuti panduan README untuk menghubungkan Google Apps Script.','err');return}const data={action:'submit',name:$('name').value.trim(),whatsapp:$('wa').value.trim(),email:$('email').value.trim(),testimonial:$('testimonial').value.trim(),materialRequest:$('request').value.trim()};$('payload').value=JSON.stringify(data);$('claimForm').action=API_URL;$('submitBtn').disabled=true;$('submitBtn').textContent='Mengirim...';showStatus($('status'),'Sedang mengirim data dan menyiapkan email bonus...','ok')});
-window.addEventListener('message',e=>{if(!e.data||e.data.source!=='claim-tool')return;const d=e.data;if(d.action==='submit'){if(d.ok){$('claimPanel').hidden=true;$('donePanel').hidden=false}else{showStatus($('status'),d.message||'Pengiriman gagal. Coba lagi atau hubungi admin.','err');$('submitBtn').disabled=false;$('submitBtn').textContent='Submit & Klaim Bonus →'}}if(d.action==='config'){showStatus($('adminStatus'),d.message|| (d.ok?'Pengaturan tersimpan.':'Gagal menyimpan.'),d.ok?'ok':'err');if(d.ok)loadConfig()}});
+$('claimForm').addEventListener('submit',e=>{
+  if(!valid()){e.preventDefault();return}
+  if(!API_URL.startsWith('https://script.google.com/')){e.preventDefault();showStatus($('status'),'Backend belum dipasang. Masukkan URL Apps Script terlebih dahulu.','err');return}
+  const data={action:'submit',name:$('name').value.trim(),whatsapp:$('wa').value.trim(),email:$('email').value.trim(),testimonial:$('testimonial').value.trim(),materialRequest:$('request').value.trim()};
+  $('payload').value=JSON.stringify(data);$('claimForm').action=API_URL;$('submitBtn').disabled=true;$('submitBtn').textContent='Mengirim...';
+  showStatus($('status'),'Sedang mengirim data dan menyiapkan email bonus...','ok');
+});
+window.addEventListener('message',e=>{
+  if(!e.data||e.data.source!=='claim-tool')return;
+  const d=e.data;
+  if(d.action==='submit'){
+    if(d.ok){$('claimPanel').hidden=true;$('donePanel').hidden=false}
+    else{showStatus($('status'),d.message||'Pengiriman gagal. Coba lagi atau hubungi admin.','err');$('submitBtn').disabled=false;$('submitBtn').textContent='Submit & Klaim Bonus →'}
+  }
+  if(d.action==='config'){
+    clearTimeout(adminSaveTimer);
+    $('saveConfig').disabled=false;$('saveConfig').textContent='Save';
+    showStatus($('adminStatus'),d.message||(d.ok?'Pengaturan berhasil disimpan.':'Gagal menyimpan.'),d.ok?'ok':'err');
+    if(d.ok)loadConfig();
+  }
+});
 $('adminToggle').onclick=()=>{$('adminPanel').classList.toggle('show');if($('adminPanel').classList.contains('show'))loadConfig()};
-$('reloadConfig').onclick=loadConfig;
-$('saveConfig').onclick=()=>{if(!API_URL.startsWith('https://script.google.com/')){showStatus($('adminStatus'),'URL Apps Script belum dipasang.','err');return}const p={action:'saveConfig',password:$('adminPassword').value,eventName:$('cfgEvent').value,title:$('cfgTitle').value,description:$('cfgDesc').value,testimonialQuestion:$('cfgTestimonial').value,requestQuestion:$('cfgRequest').value,fileName:$('cfgFileName').value,fileDescription:$('cfgFileDesc').value,fileId:$('cfgFileId').value};postToBackend(p,'adminFrame')};
-function postToBackend(obj,target){let f=document.createElement('form');f.method='post';f.action=API_URL;f.target=target;let i=document.createElement('input');i.name='payload';i.value=JSON.stringify(obj);f.appendChild(i);document.body.appendChild(f);f.submit();f.remove()}
+$('reloadConfig').onclick=()=>{showStatus($('adminStatus'),'Memuat pengaturan...','ok');loadConfig()};
+$('saveConfig').onclick=()=>{
+  if(!API_URL.startsWith('https://script.google.com/')){showStatus($('adminStatus'),'URL Apps Script belum dipasang.','err');return}
+  const p={action:'saveConfig',password:$('adminPassword').value,eventName:$('cfgEvent').value,title:$('cfgTitle').value,description:$('cfgDesc').value,testimonialQuestion:$('cfgTestimonial').value,requestQuestion:$('cfgRequest').value,fileName:$('cfgFileName').value,fileDescription:$('cfgFileDesc').value,fileId:$('cfgFileId').value,emailSubject:$('cfgEmailSubject').value,emailBody:$('cfgEmailBody').value};
+  $('saveConfig').disabled=true;$('saveConfig').textContent='Saving...';showStatus($('adminStatus'),'Sedang menyimpan pengaturan...','ok');
+  postToBackend(p,'adminFrame');
+  clearTimeout(adminSaveTimer);
+  adminSaveTimer=setTimeout(()=>{$('saveConfig').disabled=false;$('saveConfig').textContent='Save';showStatus($('adminStatus'),'Belum menerima konfirmasi dari Apps Script. Periksa URL deployment, izin akses, dan versi deployment.','err')},25000);
+};
+function postToBackend(obj,target){
+  const f=document.createElement('form');f.method='post';f.action=API_URL;f.target=target;f.style.display='none';
+  const i=document.createElement('input');i.type='hidden';i.name='payload';i.value=JSON.stringify(obj);f.appendChild(i);document.body.appendChild(f);f.submit();
+  setTimeout(()=>f.remove(),3000);
+}
 loadConfig();
 </script>
 </body></html>
